@@ -1,0 +1,10 @@
+^D:\DEV\DANGADLEDEPS\SDL3-SUBBUILD\CMAKEFILES\7F989A4CFE2457284C13ED8FD77ADD33\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Dev/DangadleDeps/sdl3-subbuild -BD:/Dev/DangadleDeps/sdl3-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Dev/DangadleDeps/sdl3-subbuild/sdl3-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

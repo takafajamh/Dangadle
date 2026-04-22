@@ -1,0 +1,150 @@
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\5861825DCA3A638F5CD6E2BEB37A8A2F\SDL3_MIXER-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/tmp/sdl3_mixer-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/src/sdl3_mixer-populate-stamp/Debug/sdl3_mixer-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\5861825DCA3A638F5CD6E2BEB37A8A2F\SDL3_MIXER-POPULATE-DOWNLOAD.RULE
+setlocal
+cd D:\Dev\DangadleDeps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/tmp/sdl3_mixer-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/src/sdl3_mixer-populate-stamp/Debug/sdl3_mixer-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\5861825DCA3A638F5CD6E2BEB37A8A2F\SDL3_MIXER-POPULATE-UPDATE.RULE
+setlocal
+cd D:\Dev\DangadleDeps\sdl3_mixer-src
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/tmp/sdl3_mixer-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\5861825DCA3A638F5CD6E2BEB37A8A2F\SDL3_MIXER-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/src/sdl3_mixer-populate-stamp/Debug/sdl3_mixer-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\5861825DCA3A638F5CD6E2BEB37A8A2F\SDL3_MIXER-POPULATE-CONFIGURE.RULE
+setlocal
+cd D:\Dev\DangadleDeps\sdl3_mixer-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/src/sdl3_mixer-populate-stamp/Debug/sdl3_mixer-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\5861825DCA3A638F5CD6E2BEB37A8A2F\SDL3_MIXER-POPULATE-BUILD.RULE
+setlocal
+cd D:\Dev\DangadleDeps\sdl3_mixer-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/src/sdl3_mixer-populate-stamp/Debug/sdl3_mixer-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\5861825DCA3A638F5CD6E2BEB37A8A2F\SDL3_MIXER-POPULATE-INSTALL.RULE
+setlocal
+cd D:\Dev\DangadleDeps\sdl3_mixer-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/src/sdl3_mixer-populate-stamp/Debug/sdl3_mixer-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\5861825DCA3A638F5CD6E2BEB37A8A2F\SDL3_MIXER-POPULATE-TEST.RULE
+setlocal
+cd D:\Dev\DangadleDeps\sdl3_mixer-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/src/sdl3_mixer-populate-stamp/Debug/sdl3_mixer-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\CDBF97537A805DE66B306245276E97DE\SDL3_MIXER-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/Dev/DangadleDeps/sdl3_mixer-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/CMakeFiles/Debug/sdl3_mixer-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate-prefix/src/sdl3_mixer-populate-stamp/Debug/sdl3_mixer-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\9F32253FCE784CD3E0341798A42510AB\SDL3_MIXER-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Dev/DangadleDeps/sdl3_mixer-subbuild -BD:/Dev/DangadleDeps/sdl3_mixer-subbuild --check-stamp-file D:/Dev/DangadleDeps/sdl3_mixer-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

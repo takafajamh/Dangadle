@@ -1,0 +1,46 @@
+# ── Build directories ──
+build/
+cmake-build-*/
+out/
+
+# ── IDE files ──
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# ── CMake generated ──
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Node (temp scripts) ──
+node_modules/
+package-lock.json
+package.json
+
+# ── Compiled objects ──
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.wasm
+*.js.map
+.data
+
+# ── Temporary ──
+*.tmp
+*.swp
+*~

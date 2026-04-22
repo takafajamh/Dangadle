@@ -1,0 +1,10 @@
+^D:\DEV\DANGADLEDEPS\SDL3_MIXER-SUBBUILD\CMAKEFILES\9F32253FCE784CD3E0341798A42510AB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Dev/DangadleDeps/sdl3_mixer-subbuild -BD:/Dev/DangadleDeps/sdl3_mixer-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Dev/DangadleDeps/sdl3_mixer-subbuild/sdl3_mixer-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
